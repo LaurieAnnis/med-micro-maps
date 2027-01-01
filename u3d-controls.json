@@ -35,6 +35,10 @@
       "Move"
     ],
     [
+      "Press left side, wait, then drag",
+      "Sprint"
+    ],
+    [
       "Drag right side",
       "Look"
     ],
@@ -49,10 +53,6 @@
     [
       "Double-tap bottom middle",
       "Jump"
-    ],
-    [
-      "Hold left side, then drag",
-      "Sprint"
     ]
   ],
   "vr": [
